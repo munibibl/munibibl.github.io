@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Русские детские книги: полный каталог поиска</title>
+    <link rel="stylesheet" href="./app.css?v=books-build-2026-03-20_11-22-16-673" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">Munich Library Local Catalog Prototype</p>
+        <h1>Русские детские книги</h1>
+        <p class="hero-copy">
+          Локальная статическая витрина полного поиска
+          <code>Themensuche = Bilderbuch / Russisch</code>. Covers load from local cache
+          first and metadata comes from canonical book files with refreshed availability.
+        </p>
+        <div class="hero-meta">
+          <div class="meta-pill"><span class="meta-label">Книг</span><strong id="total-count">0</strong></div>
+          <div class="meta-pill"><span class="meta-label">В наличии</span><strong id="available-count">0</strong></div>
+          <div class="meta-pill"><span class="meta-label">На руках</span><strong id="checkedout-count">0</strong></div>
+        </div>
+      </header>
+      <section class="toolbar">
+        <label class="search-control"><span>Поиск</span><input id="search-input" type="search" placeholder="Название, автор, ISBN, библиотека" /></label>
+        <div class="filter-group" aria-label="Availability filter">
+          <button class="filter-chip is-active" data-filter="all" type="button">Все</button>
+          <button class="filter-chip" data-filter="available" type="button">В наличии</button>
+          <button class="filter-chip" data-filter="checked_out" type="button">На руках</button>
+          <button class="filter-chip" data-filter="free_order_candidate" type="button">Можно заказать</button>
+        </div>
+        <label class="publisher-control"><span>Издательство</span><select id="publisher-select"><option value="all">Все издательства</option></select></label>
+      </section>
+      <section class="results-header"><div><h2>Результаты</h2><p id="results-summary"></p></div></section>
+      <main><section id="cards" class="cards" aria-live="polite"></section><p id="empty-state" class="empty-state" hidden>Под текущие фильтры ничего не подходит.</p></main>
+    </div>
+    <script src="./data.js?v=books-build-2026-03-20_11-22-16-673"></script>
+    <script src="./publishers.js?v=books-build-2026-03-20_11-22-16-673"></script>
+    <script src="../../data/cover-cache/index.js?v=books-build-2026-03-20_11-22-16-673"></script>
+    <script src="./covers.js?v=books-build-2026-03-20_11-22-16-673"></script>
+    <script src="./app.js?v=books-build-2026-03-20_11-22-16-673"></script>
+  </body>
+</html>
